@@ -1,0 +1,9 @@
+python-telegram-bot==20.8
+google-generativeai
+reportlab
+SpeechRecognition
+pyaudio
+python-dotenv
+gspread
+oauth2client
+git+https://github.com/openai/whisper.git

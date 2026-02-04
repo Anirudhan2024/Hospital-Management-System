@@ -1,0 +1,9 @@
+{
+    "total_beds": 10,
+    "allocated_beds": [
+        {
+            "bed_number": 2,
+            "patient_name": "abc"
+        }
+    ]
+}
